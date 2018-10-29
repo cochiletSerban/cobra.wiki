@@ -7,5 +7,5 @@ Team Members
 * Dudau Adrian Constantin - [adrian-dudau](https://github.com/adrian-dudau)
 * Mocanu Madalin - ToDo
 * Stoiu Andreea Gina - [andreeastoiuu](https://github.com/andreeastoiuu)
-<br>
+<br><\br>
 Coding Style: [JavaScript Standard](https://google.github.io/styleguide/jsguide.html)
