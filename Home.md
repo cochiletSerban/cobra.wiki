@@ -9,3 +9,5 @@ Team Members
 * Stoiu Andreea Gina - [andreeastoiuu](https://github.com/andreeastoiuu)
 
 Coding Style: [JavaScript Standard](https://google.github.io/styleguide/jsguide.html)
+
+Tech Used: JavaScript
