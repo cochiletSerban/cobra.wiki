@@ -2,9 +2,9 @@ Welcome to the cobra wiki!
 
 Team Members
 * Anghelus Dragos - ToDo
-* Cochilet Serban - cochiletSerban
-* Costache Alexandru Marian - alexkratos
+* Cochilet Serban - [cochiletSerban](https://github.com/cochiletSerban)
+* Costache Alexandru Marian - [alexkratos](https://github.com/alexkratos)
 * Dudau Adrian Constantin - [adrian-dudau](https://github.com/adrian-dudau)
 * Mocanu Madalin - ToDo
-* Stoiu Andreea Gina - andreeastoiuu
+* Stoiu Andreea Gina - [andreeastoiuu](https://github.com/andreeastoiuu)
 
