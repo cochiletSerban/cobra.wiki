@@ -10,4 +10,4 @@ Team Members
 
 Coding Style: [JavaScript Standard](https://google.github.io/styleguide/jsguide.html)
 
-Tech Used: JavaScript
+Tech Used: JavaScript, CSS, HTML
