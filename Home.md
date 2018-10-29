@@ -8,3 +8,4 @@ Team Members
 * Mocanu Madalin - ToDo
 * Stoiu Andreea Gina - [andreeastoiuu](https://github.com/andreeastoiuu)
 
+[Coding Style JavaScript Standard](https://google.github.io/styleguide/jsguide.html)
