@@ -1,6 +1,6 @@
 Welcome to the cobra wiki!
 
-Team Members
+Team Members* 
 Anghelus Dragos - ToDo
 Cochilet Serban - cochiletSerban
 Costache Alexandru Marian - alexkratos
